@@ -28,8 +28,6 @@ def create_app() -> Flask:
     """
 
     load_dotenv()
-    for key, value in os.environ.items():
-        print(f"{key}: {value}")
 
     app = Flask(__name__)
 
